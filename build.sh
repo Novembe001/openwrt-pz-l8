@@ -667,7 +667,7 @@ main() {
     download_bdf_files
     setup_ccache
     update_feeds
-    download_toolchain
+    #download_toolchain
     build_variants
 
     echo ""
